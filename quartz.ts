@@ -13,7 +13,8 @@ const site = await createSite({
     heading: "How it works, and why.",
     text: "The internal docs of Callout Studio: its mechanisms, its data flow, and every place a change has to land.",
   },
-  chapterCards: false,
+  hideChapterTables: false,
+  graphTitle: "Map of the internals",
   notFound: {
     siteName: "the internal docs",
     surprise: "https://www.youtube.com/watch?v=xMHJGd3wwZk",
@@ -34,16 +35,6 @@ const site = await createSite({
     primary: { text: "Start reading", href: "./01-overview" },
     secondary: { text: "View the source", href: "https://github.com/Callout-Studio/obsidian", icon: "github" },
     image: "core-loop.svg",
-  },
-  footer: {
-    name: "Callout Studio",
-    year: 2026,
-    license: { text: "ISC license", href: `https://github.com/${repository}/blob/master/LICENSE` },
-    links: [
-      { text: "Privacy", href: "https://callout-studio.github.io/internal-docs/27-privacy-and-permissions" },
-      { text: "Install", href: "https://community.obsidian.md/plugins/callout-studio", hideOnSmallPhone: true },
-      { text: "User docs", href: "https://callout-studio.github.io/docs/", hideOnPhone: true },
-    ],
   },
 })
 
