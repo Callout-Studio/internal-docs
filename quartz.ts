@@ -19,6 +19,7 @@ const site = await createSite({
     siteName: "the internal docs",
     surprise: "https://www.youtube.com/watch?v=xMHJGd3wwZk",
   },
+  railReplacesHelp: true,
   rail: {
     title: "Contribute",
     links: [
