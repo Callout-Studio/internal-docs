@@ -18,9 +18,14 @@
 	},
 	"quartz": {
 		"configuration": {
-			"pageTitle": "Callout Studio Internal Docs",
+			"pageTitle": "Internal Docs",
 			"pageTitleSuffix": " | Callout Studio Internal Docs",
 			"baseUrl": "callout-studio.github.io/internal-docs"
+		},
+		"plugins": {
+			"@quartz-community/graph": {
+				"enabled": false
+			}
 		}
 	}
 }

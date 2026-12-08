@@ -13,7 +13,7 @@ const site = await createSite({
     heading: "How it works, and why.",
     text: "The internal docs of Callout Studio: its mechanisms, its data flow, and every place a change has to land.",
   },
-  hideChapterTables: false,
+  hideChapterTables: true,
   graphTitle: "Map of the internals",
   notFound: {
     siteName: "the internal docs",
